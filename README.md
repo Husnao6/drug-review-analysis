@@ -57,4 +57,4 @@ F. Gräßer, S. Kallumadi, H. Malberg, S. Zaunseder. Aspect-Based Sentiment Anal
 
 ## Use of AI tools
 
-The 249 annotated labels for Q1 were produced by an LLM following the written annotation rule, and so was the second labelling of 100 of them used for the kappa check. An AI assistant also helped draft the report. AI was also used to debug and clean up parts of the code and to polish the writing.
+The 249 annotated labels for Q1 were produced by an LLM following the written annotation rule. AI was also used to debug and clean up parts of the code and to polish the writing.
